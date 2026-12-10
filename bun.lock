@@ -5,11 +5,11 @@
     "": {
       "name": "spitzli-release-checklist",
       "dependencies": {
-        "@spitzli/ui": "git+ssh://git@github.com/cloud-plugin/ui.git#49b4adab7330d917627f66ae99d87609cfb04066",
+        "@spitzli/ui": "git+https://github.com/cloud-plugin/ui.git#49b4adab7330d917627f66ae99d87609cfb04066",
       },
     },
   },
   "packages": {
-    "@spitzli/ui": ["@spitzli/ui@git+ssh://git@github.com/cloud-plugin/ui.git#49b4adab7330d917627f66ae99d87609cfb04066", {}, "49b4adab7330d917627f66ae99d87609cfb04066"],
+    "@spitzli/ui": ["@spitzli/ui@github:cloud-plugin/ui#49b4ada", {}, "cloud-plugin-ui-49b4ada", "sha512-1ad7RFkEqys4ZlddysW45Pwz8q8h6l4WqjAIeHBRbkIFboR6Z9PLiVb8Ijdou+dexJ2BKbZe8wM9bEH8zm+Vfw=="],
   }
 }

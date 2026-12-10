@@ -8,6 +8,6 @@
     "build": "bun build.ts"
   },
   "dependencies": {
-    "@spitzli/ui": "git+ssh://git@github.com/cloud-plugin/ui.git#49b4adab7330d917627f66ae99d87609cfb04066"
+    "@spitzli/ui": "git+https://github.com/cloud-plugin/ui.git#49b4adab7330d917627f66ae99d87609cfb04066"
   }
 }
