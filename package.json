@@ -1,0 +1,13 @@
+{
+  "name": "spitzli-release-checklist",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.4.3",
+  "scripts": {
+    "build": "bun build.ts"
+  },
+  "dependencies": {
+    "@spitzli/ui": "git+ssh://git@github.com/cloud-plugin/ui.git#49b4adab7330d917627f66ae99d87609cfb04066"
+  }
+}

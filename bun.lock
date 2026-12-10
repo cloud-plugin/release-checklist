@@ -1,0 +1,15 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "spitzli-release-checklist",
+      "dependencies": {
+        "@spitzli/ui": "git+ssh://git@github.com/cloud-plugin/ui.git#49b4adab7330d917627f66ae99d87609cfb04066",
+      },
+    },
+  },
+  "packages": {
+    "@spitzli/ui": ["@spitzli/ui@git+ssh://git@github.com/cloud-plugin/ui.git#49b4adab7330d917627f66ae99d87609cfb04066", {}, "49b4adab7330d917627f66ae99d87609cfb04066"],
+  }
+}
