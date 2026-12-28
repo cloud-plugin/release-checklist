@@ -9,7 +9,7 @@ await Bun.write(join(output, 'index.html'), plugin.html);
 await Bun.write(join(output, 'manifest.json'), JSON.stringify({
   schemaVersion: 1,
   id: 'example.release-checklist',
-  version: '0.1.0',
+  version: (await Bun.file(join(import.meta.dir, 'package.json')).json()).version,
   uiLibrary: plugin.uiLibrary,
   contributions: [{
     id: 'release-checklist',
