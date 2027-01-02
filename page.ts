@@ -1,4 +1,4 @@
-import { button, card, checkbox, connectPlugin, heading, mount, text } from '@spitzli/ui';
+import { button, card, checkbox, connectPlugin, heading, mount, text } from '@spitzli/ui/plugin';
 
 const progress = text('', true);
 progress.setAttribute('role', 'status');
